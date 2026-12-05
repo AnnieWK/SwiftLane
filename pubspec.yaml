@@ -1,0 +1,43 @@
+name: swiftlane
+description: SwiftLane. Accra to Kumasi dispatch and delivery app. Built by following the Trippo Flutter ride sharing tutorial series and reskinned as a dispatch and parcel courier app with fixed pickup points.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Same stack the Trippo tutorial uses for state, backend, and maps.
+  provider: ^6.1.1
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.15.5
+
+  latlong2: ^0.9.1
+  geolocator: ^11.0.0
+  geocoding: ^2.1.1
+  google_fonts: ^6.2.1
+
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  google_maps_flutter: ^2.14.2
+  http: ^1.6.0
+  flutter_map: 6.1.0
+  image_picker: ^1.2.3
+  supabase_flutter: ^2.16.0
+  shared_preferences: ^2.5.5
+  connectivity_plus: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
